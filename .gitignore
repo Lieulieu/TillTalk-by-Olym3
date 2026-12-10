@@ -1,0 +1,34 @@
+node_modules/
+.next/
+dist/
+*.wasm
+*.wasm.br.b64
+.env
+*.env
+.env.*
+!.env.example
+.DS_Store
+
+# TillTalk – báo cáo kiểm tra AWS (chứa Account ID/ARN) & môi trường Python
+reports/
+.venv/
+__pycache__/
+
+# Anchor / Solana
+target/
+test-ledger/
+.anchor/
+**/*-keypair.json
+programs/**/target/
+
+# TillTalk – không đưa lên kho mã / keep out of the repository
+build/
+.vscode/
+~$*
+docs/business-plan/
+docs/submit/*.docx
+scripts/clinics.thanhloi.json
+docs/submit/*.mp4
+
+# Tài liệu dự án giữ trên máy, không đưa lên GitHub (quyết định 10/12/2026)
+docs/
