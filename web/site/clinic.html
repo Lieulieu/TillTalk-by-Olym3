@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TillTalk – Quản lý lịch hẹn phòng khám</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B2545">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="staff">
+<header class="top">
+  <a class="brand" href="/" aria-label="TillTalk – trang chủ">
+    <img src="/assets/tilltalk-symbol-color.svg" alt="" width="36" height="36">
+    <span>TillTalk · Phòng khám</span>
+  </a>
+  <div class="top-actions">
+    <button id="logoutBtn" class="lang" type="button" hidden>Đăng xuất</button>
+  </div>
+</header>
+
+<main id="main">
+  <section id="loginBox" class="staff-card" hidden>
+    <h1>Quản lý lịch hẹn</h1>
+    <p class="muted">Dành cho nhân viên phòng khám được TillTalk cấp tài khoản.</p>
+    <form id="loginForm" class="form" novalidate>
+      <div class="field"><label for="em">Email</label><input id="em" type="email" autocomplete="username" required></div>
+      <div class="field"><label for="pw">Mật khẩu</label><input id="pw" type="password" autocomplete="current-password" required></div>
+      <p id="loginMsg" class="form-msg" role="alert"></p>
+      <button class="primary" type="submit">Đăng nhập</button>
+      <div class="links"><button id="forgotBtn" type="button" class="link">Quên mật khẩu?</button></div>
+    </form>
+    <form id="newPwForm" class="form" novalidate hidden>
+      <p class="lead">Lần đầu đăng nhập: đặt mật khẩu mới (ít nhất 8 ký tự, có chữ số).</p>
+      <div class="field"><label for="npw">Mật khẩu mới</label><input id="npw" type="password" autocomplete="new-password" required></div>
+      <p id="newPwMsg" class="form-msg" role="alert"></p>
+      <button class="primary" type="submit">Lưu và đăng nhập</button>
+    </form>
+    <form id="resetForm" class="form" novalidate hidden>
+      <p class="lead">Nhập mã 6 số đã gửi tới email và mật khẩu mới.</p>
+      <div class="field"><label for="rc">Mã 6 số</label><input id="rc" class="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required></div>
+      <div class="field"><label for="rpw">Mật khẩu mới</label><input id="rpw" type="password" autocomplete="new-password" required></div>
+      <p id="resetMsg" class="form-msg" role="alert"></p>
+      <button class="primary" type="submit">Đặt lại mật khẩu</button>
+    </form>
+  </section>
+
+  <section id="noAccess" class="staff-card" hidden>
+    <h1>Chưa có quyền</h1>
+    <p>Tài khoản <b id="naEmail"></b> chưa được gán cho phòng khám nào. Liên hệ quản trị TillTalk để được cấp quyền.</p>
+  </section>
+
+  <section id="board" hidden>
+    <div class="board-bar">
+      <select id="clinicSel" aria-label="Phòng khám"></select>
+      <div class="day-nav">
+        <button id="prevDay" type="button" class="secondary" aria-label="Ngày trước">‹</button>
+        <input id="dateSel" type="date" aria-label="Ngày">
+        <button id="nextDay" type="button" class="secondary" aria-label="Ngày sau">›</button>
+        <button id="todayBtn" type="button" class="secondary">Hôm nay</button>
+      </div>
+    </div>
+    <p id="demoNote" class="note" hidden>Đây là phòng khám thử nghiệm: lịch hẹn chỉ để làm quen, không phải người bệnh thật.</p>
+    <p id="counts" class="muted"></p>
+    <p id="boardMsg" class="form-msg" role="alert"></p>
+    <div id="list" class="appt-list"></div>
+    <p class="muted small-print">Thông tin người bệnh chỉ dùng để sắp xếp lịch khám. Không chụp màn hình hay chia sẻ ra ngoài. Lịch hẹn tự xóa 30 ngày sau ngày hẹn.</p>
+  </section>
+</main>
+
+<script src="/clinic.js" defer></script>
+</body>
+</html>

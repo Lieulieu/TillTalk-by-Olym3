@@ -1,0 +1,260 @@
+[
+  {
+    "id": "thanhloi-cantho",
+    "name": "Phòng chẩn trị YHCT Y Pháp Liên Tâm Thành Lợi – Cần Thơ",
+    "city": "Cần Thơ",
+    "address": "202A đường Trần Hưng Đạo, TP Cần Thơ",
+    "notifyEmail": "pkct@olym3.com",
+    "replyTo": "yphaplientam.com@gmail.com",
+    "slotMinutes": 30,
+    "capacity": 2,
+    "hours": {
+      "mon": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ]
+    },
+    "closedDates": [],
+    "demo": false,
+    "active": true,
+    "phone": "0974639191"
+  },
+  {
+    "id": "thanhloi-vinhlong",
+    "name": "Phòng chẩn trị YHCT Y Pháp Liên Tâm Thành Lợi – Vĩnh Long",
+    "city": "Vĩnh Long",
+    "address": "3766 Tổ 14, Khóm Thành Công, Xã Tân Quới, Tỉnh Vĩnh Long",
+    "notifyEmail": "pkvl@olym3.com",
+    "replyTo": "yphaplientam.com@gmail.com",
+    "slotMinutes": 30,
+    "capacity": 2,
+    "hours": {
+      "mon": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ]
+    },
+    "closedDates": [],
+    "demo": false,
+    "active": true,
+    "phone": "0974639191"
+  },
+  {
+    "id": "thanhloi-camau",
+    "name": "Phòng chẩn trị YHCT Y Pháp Liên Tâm Thành Lợi – Cà Mau",
+    "city": "Cà Mau",
+    "address": "Bến Sông Đốc, Thành phố Cà Mau",
+    "notifyEmail": "pkcm@olym3.com",
+    "replyTo": "yphaplientam.com@gmail.com",
+    "slotMinutes": 30,
+    "capacity": 2,
+    "hours": {
+      "mon": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:30",
+          "11:30"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ]
+    },
+    "closedDates": [],
+    "demo": false,
+    "active": true,
+    "phone": "0974639191"
+  }
+]

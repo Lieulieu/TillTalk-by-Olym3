@@ -1,0 +1,14 @@
+{
+  "name": "TillTalk by SkillTutorAI",
+  "short_name": "TillTalk",
+  "description": "Hỏi đáp kiến thức sức khỏe cộng đồng bằng giọng nói hoặc chữ.",
+  "lang": "vi",
+  "start_url": "/?src=pwa",
+  "display": "standalone",
+  "background_color": "#FAF8F2",
+  "theme_color": "#0B2545",
+  "icons": [
+    { "src": "/assets/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

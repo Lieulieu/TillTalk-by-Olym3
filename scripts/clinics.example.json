@@ -1,0 +1,23 @@
+[
+  {
+    "id": "pk-vidu-ninhkieu",
+    "name": "Phòng khám Ví Dụ – Ninh Kiều",
+    "city": "Cần Thơ",
+    "address": "Số nhà, đường, phường, thành phố Cần Thơ",
+    "phone": "0292xxxxxxx",
+    "notifyEmail": "lichhen@phongkham-vidu.vn",
+    "slotMinutes": 30,
+    "capacity": 2,
+    "hours": {
+      "mon": [["07:30", "11:30"], ["13:30", "17:00"]],
+      "tue": [["07:30", "11:30"], ["13:30", "17:00"]],
+      "wed": [["07:30", "11:30"], ["13:30", "17:00"]],
+      "thu": [["07:30", "11:30"], ["13:30", "17:00"]],
+      "fri": [["07:30", "11:30"], ["13:30", "17:00"]],
+      "sat": [["07:30", "11:30"]]
+    },
+    "closedDates": ["2027-01-01"],
+    "demo": false,
+    "active": false
+  }
+]

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TillTalk – Hỏi đáp sức khỏe cộng đồng</title>
+<meta name="description" content="TillTalk by SkillTutorAI: hỏi đáp kiến thức sức khỏe cộng đồng bằng giọng nói hoặc chữ, ngay trên điện thoại. Không cần cài đặt.">
+<meta name="theme-color" content="#0B2545">
+<meta property="og:title" content="TillTalk by SkillTutorAI">
+<meta property="og:description" content="Trò chuyện cởi mở. Chăm sóc an toàn. Hỏi bằng giọng nói, ngay trên điện thoại.">
+<meta property="og:image" content="/assets/og-image-1200x630.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon-180x180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="TillTalk – trang chủ">
+    <img src="/assets/tilltalk-symbol-color.svg" alt="" width="36" height="36">
+    <span>TillTalk</span>
+  </a>
+  <div class="top-actions">
+    <button id="langBtn" class="lang" type="button" aria-label="Đổi ngôn ngữ">EN</button>
+    <a class="sos" href="tel:115" data-t="call115">Gọi 115</a>
+    <button id="menuBtn" class="menu" type="button" aria-label="Menu" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section id="welcome" class="welcome">
+    <h1 data-t="hello">Chào bạn! Bạn muốn hỏi gì về sức khỏe cộng đồng?</h1>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <p id="todayLabel" class="today" hidden data-t="todayLabel">Cuộc trò chuyện hôm nay</p>
+  <ol id="thread" class="thread" aria-live="polite"></ol>
+  <div id="dayBar" class="daybar" hidden>
+    <button id="clearBtn" type="button" class="link" data-t="clear">Xóa cuộc trò chuyện</button>
+  </div>
+</main>
+
+<div class="dock">
+  <p id="status" class="status" role="status"></p>
+  <div id="voiceBar" class="voicebar" hidden>
+    <span id="voiceCount" aria-live="polite"></span>
+    <button id="voiceEdit" type="button" class="ghost">Sửa</button>
+    <button id="voiceSend" type="button" class="go">Gửi ngay</button>
+  </div>
+  <button id="micBtn" class="mic" type="button" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2z"/></svg>
+    <span id="micLabel" data-t="mic">Bấm để nói</span>
+  </button>
+  <form id="askForm" class="ask" autocomplete="off">
+    <label for="q" class="sr" data-t="typeLabel">Câu hỏi của bạn</label>
+    <input id="q" name="q" maxlength="800" enterkeyhint="send" data-tp="typeHere" placeholder="Hoặc gõ câu hỏi ở đây">
+    <button id="sendBtn" type="submit" data-t="send">Gửi</button>
+  </form>
+  <footer class="foot">
+    <span data-t="disclaimer">Công cụ học tập, không thay thế bác sĩ.</span>
+    <button type="button" class="link" id="privacyBtn" data-t="privacy">Quyền riêng tư</button>
+  </footer>
+</div>
+
+<dialog id="consent" class="sheet" aria-labelledby="consentTitle">
+  <h2 id="consentTitle" data-t="consentTitle">Trước khi bắt đầu</h2>
+  <ul>
+    <li data-t="c1">TillTalk trả lời dựa trên tư liệu Y Pháp Liên Tâm. Đây là công cụ học tập, <b>không chẩn đoán, không kê đơn</b>.</li>
+    <li data-t="c2">Khi cấp cứu, hãy gọi ngay <b>115</b>.</li>
+    <li data-t="c3">Câu hỏi được gửi tới máy chủ AWS để trả lời. Hệ thống không lưu nội dung câu hỏi quá <b>30 ngày</b>.</li>
+    <li data-t="c4">Đừng nhập họ tên, số điện thoại, số giấy tờ hay mã hồ sơ bệnh án.</li>
+    <li data-t="c5">Cuộc trò chuyện hôm nay được giữ <b>trên điện thoại này</b> tới hết ngày. Nếu dùng chung máy, hãy bấm <b>Xóa cuộc trò chuyện</b>.</li>
+  </ul>
+  <button id="agreeBtn" class="primary" type="button" data-t="agree">Tôi đồng ý, bắt đầu</button>
+</dialog>
+
+<dialog id="privacy" class="sheet" aria-labelledby="privacyTitle">
+  <h2 id="privacyTitle" data-t="privacy">Quyền riêng tư</h2>
+  <p data-t="p1">TillTalk by SkillTutorAI không yêu cầu đăng nhập. Câu hỏi (chữ hoặc giọng nói) được xử lý trên Amazon Web Services để tạo câu trả lời.</p>
+  <p data-t="p2">Giọng nói được chuyển thành chữ ngay khi bạn nói và không được lưu thành tệp âm thanh. Nhật ký hệ thống chỉ ghi số liệu kỹ thuật (độ dài câu hỏi, thời gian trả lời), được xóa sau 30 ngày.</p>
+  <p data-t="p4">Câu hỏi và câu trả lời trong ngày chỉ được lưu trên trình duyệt của điện thoại này để bạn xem lại khi tải lại trang. Chúng tự xóa lúc 0 giờ, hoặc khi bạn bấm Xóa cuộc trò chuyện.</p>
+  <p data-t="p5">Khi đặt lịch khám, bạn tạo tài khoản bằng email. Họ tên, số điện thoại và lý do khám chỉ được gửi cho phòng khám bạn chọn và được xóa 30 ngày sau ngày hẹn. Bạn có thể xóa tài khoản bất cứ lúc nào trong menu ☰ › Tài khoản.</p>
+  <p data-t="p3">Theo Luật Bảo vệ dữ liệu cá nhân, thông tin sức khỏe là dữ liệu nhạy cảm. Vui lòng không nhập thông tin định danh của bạn hay người khác.</p>
+  <button class="primary" type="button" data-close data-t="close">Đóng</button>
+</dialog>
+
+<dialog id="panel" class="sheet panel" aria-labelledby="panelTitle">
+  <div class="panel-head">
+    <button id="panelBack" class="icon" type="button" aria-label="Quay lại / Back" hidden>‹</button>
+    <h2 id="panelTitle"></h2>
+    <button id="panelClose" class="icon" type="button" aria-label="Đóng / Close">×</button>
+  </div>
+  <div id="panelBody" class="panel-body"></div>
+</dialog>
+
+<script src="/stt.js" defer></script>
+<script src="/app.js" defer></script>
+<script src="/booking.js" defer></script>
+</body>
+</html>
