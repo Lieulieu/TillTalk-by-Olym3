@@ -1,4 +1,4 @@
-# TillTalk by SkillTutorAI
+# TillTalk by Olym3
 
 A free, bilingual (Vietnamese/English) voice-and-text health guide for rural Mekong Delta communities. TillTalk gives cited answers from a curated integrative-medicine knowledge base, applies safety guardrails, and lets people book visits at partner clinics, all from one phone screen.
 
@@ -98,4 +98,4 @@ More detail: [agent/README.md](agent/README.md) and [web/README.md](web/README.m
 
 ## License
 
-Proprietary, all rights reserved. Shared privately with hackathon judges for evaluation only.
+MIT © OLYM3 COMPANY. See [LICENSE](LICENSE).
